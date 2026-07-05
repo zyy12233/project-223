@@ -87,8 +87,8 @@ export const patterns = {
   city: '@city',
   /** 地址 */
   address: '@county(true)',
-  /** 公司名 */
-  company: '@cname有限公司',
+  /** 组织名 */
+  organization: '@ctitle(4,8)',
   /** 段落文本 */
   paragraph: '@cparagraph',
   /** 标题 */

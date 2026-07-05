@@ -1,7 +1,7 @@
 {
   "name": "frontend-vibe-coding-template",
   "version": "1.0.0",
-  "author": "Systech IoT Frontend Team.",
+  "author": "Frontend Team.",
   "private": true,
   "type": "module",
   "scripts": {
